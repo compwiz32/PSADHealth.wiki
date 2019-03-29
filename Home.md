@@ -7,12 +7,11 @@ We believe that the configuration should be separate from the test code to provi
 
 Some of the concepts followed when creating these tools are listed below.
 
-1.  Identify the tests you want to automate.
-     These tests can be as simple, or complex as you would like to make them:
-        * Built-in commands parsed for output.
-        * Simple commands run against multiple systems (i.e. check systems are online with Ping).
-        * Custom commands that read data.
-        * Custom commands that create and track data.
+1.  Identify the tests you want to automate.  These tests can be as simple, or complex as you would like to make them:
+    * Built-in commands parsed for output.
+    * Simple commands run against multiple systems (i.e. check systems are online with Ping).
+    * Custom commands that read data.
+    * Custom commands that create and track data.
 
 2. Identify where the tests should run:
    * Run on a single server, reaching out to remote systems.
