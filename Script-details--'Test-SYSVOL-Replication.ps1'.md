@@ -51,7 +51,8 @@ The script will query the local Event log for failure event codes in the past 2 
 
 ### NOTES
   Authors: Greg Onstot
-  The concept is based on a script originally published by Jorge de Almeida Pinto.
+
+    The concept is based on a script originally published by Jorge de Almeida Pinto.
   The original can be found here:
     https://jorgequestforknowledge.wordpress.com/2014/02/17/testing-sysvol-replication-latencyconvergence-through-powershell-update-3/
 
