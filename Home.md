@@ -52,9 +52,9 @@ Feel free to pick and choose what you want run.  Each tool is independent of the
 
 ## Functionality 
   All scripts have been tested for full functionality in multiple environments by the authors.
-# That said, there is probably room for improvement in all of the scripts, and not all options have been enabled in each script/function.  See the TBD highlights in the WIKI for each script to see where we have identified these missing levels of configuration.  Most scripts could use better error handling as well.
-# Please select any of these items and create a Pull Request to help improve this tool set.
+ That said, there is probably room for improvement in all of the scripts, and not all options have been enabled in each script/function.  See the TBD highlights in the WIKI for each script to see where we have identified these missing levels of configuration.  Most scripts could use better error handling as well.
+ Please select any of these items and create a Pull Request to help improve this tool set.
 
 ## Style Guide
   We will be adding guidelines for code style we would like to see in the PRs at some point in the future.
-# For now functionality of the code is the priority. 
+ For now functionality of the code is the priority. 
