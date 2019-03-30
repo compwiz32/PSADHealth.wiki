@@ -10,7 +10,7 @@
   
 
 ### Connection type:
-    PowerShell ActiveDirectory Module
+    Remote WMI
 
 
 ### Automatic repair option:
