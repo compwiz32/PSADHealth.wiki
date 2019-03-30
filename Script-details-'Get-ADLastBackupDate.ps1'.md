@@ -21,6 +21,9 @@ N/A
     17053 - End of test
     17054 - Alert Email Sent
 
+### Alert Cleared Notice
+The script will query the local Event log for failure event codes in the past 24 hours.  If there was a previous failure, but the test succeeds on the current run, an alert will be sent that the previously seen errors have been cleared.
+
 
 ### Currently Configured Output Options:
     Event Log
