@@ -37,3 +37,11 @@ Some of the concepts followed when creating these tools are listed below.
    * What can you Add?  Help add support for other options.
 
 
+## Running these tools.
+If you are familiar with the tiered access model you know that Domain Controllers are considered to be Tier0 systems.
+Our guidance is to create a Tier0 Tool server, and secure access to it as if it were another DC, and run these monitors from there.
+
+## Required Service Account
+To fully be able allow for the scripts to attempt repairs of issues found on the DCs, a Domain Admin level service account would need to be created for running the associated scheduled tasks.  
+Alternatively, to run all the monitors, you could avoid making the account a Domain Admin by delegating read/write access to a location in SYSVOL, and to the default computers container. Additional access to attempt repairs could also be delegated.
+Either way our guidance would be to lock the usage of this service account to only the Tier0 systems.
