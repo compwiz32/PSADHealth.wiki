@@ -20,10 +20,13 @@ Yes, if the time drift is higher than the defined limit, the script will run 'w3
     17033 - End of test
     17034 - Alert Email Sent
     17035 - Automated Repair Attempted
-   
+
+### Currently Configured Output Options
+    Event Log
+    Email
+    Slack   
 
 ### NOTES
     Authors: Mike Kanakos, Greg Onstot
-    Version: 0.8
-    Version Date: 2/08/2019
+
  
