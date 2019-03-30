@@ -6,7 +6,7 @@
 
  
 ### Script Type:
-  This script runs from a source server, determines the DC with the PDCE role, targets it, and creates a text file in \SYSVO\<DomainName>\Scripts.
+  This script runs from a source server, determines the DC with the PDCE role, targets it, and creates a text file in \SYSVOL\<DomainName>\Scripts.
   
   By default it will query the DCs for about 60 minutes.  
 
