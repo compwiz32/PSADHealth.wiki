@@ -1,5 +1,5 @@
 ### SYNOPSIS
-    Builds the Scheduled tasks to run the tests
+    Tool Server Configuration automation. 
 
     
 ### DESCRIPTION
