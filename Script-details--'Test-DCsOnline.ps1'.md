@@ -7,7 +7,7 @@
 
  
 ### Script Type:
-  This script runs from a source server and connects to each DC, and validates and ICMP response is received.
+  This script runs from a source server and connects to each DC, and validates an ICMP response is received.
 If there is no response an alert will be generated.
 
 
