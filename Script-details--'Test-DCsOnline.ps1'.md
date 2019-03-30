@@ -1,5 +1,5 @@
 ### SYNOPSIS
-  This script will validate connectivity to your DC. 
+  This script will validate connectivity to your DCs from the tool server. 
 
     
 ### DESCRIPTION
