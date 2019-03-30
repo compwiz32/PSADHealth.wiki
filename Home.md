@@ -45,3 +45,8 @@ Our guidance is to create a Tier0 Tool server, secure access to it as if it were
 To fully be able allow for the scripts to attempt repairs of issues found on the DCs, a Domain Admin level service account would need to be created for running the associated scheduled tasks.  
 Alternatively, to run all the monitors, you could avoid making the account a Domain Admin by delegating read/write access to a location in SYSVOL, and to the default computers container. Additional access to attempt repairs could also be delegated.
 Either way our guidance would be to lock the usage of this service account to only the Tier0 systems.
+
+## Which tools should you use
+We understand that every environment is unique.  As such, you may not need all of the scripts included here.
+Feel free to pick and choose what you want run.  Each tool is independent of the others.
+
