@@ -1,5 +1,5 @@
 ### SYNOPSIS
-    This script is used on your tool server to configure the JSON file with the options needed for your environment.
+  This script is used on your tool server to configure the JSON file with the options needed for your environment.
 
     
 ### DESCRIPTION
