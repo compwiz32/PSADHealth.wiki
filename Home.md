@@ -39,7 +39,7 @@ Some of the concepts followed when creating these tools are listed below.
 
 ## Running these tools.
 If you are familiar with the tiered access model you know that Domain Controllers are considered to be Tier0 systems.
-Our guidance is to create a Tier0 Tool server, and secure access to it as if it were another DC, and run these monitors from there.
+Our guidance is to create a Tier0 Tool server, secure access to it as if it were another DC, and run these monitors from there.
 
 ## Required Service Account
 To fully be able allow for the scripts to attempt repairs of issues found on the DCs, a Domain Admin level service account would need to be created for running the associated scheduled tasks.  
