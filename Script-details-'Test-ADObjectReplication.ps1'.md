@@ -37,7 +37,7 @@ N/A
     17019 - Posible old object detected
 
 ### Alert Cleared Notice
-The script will query the local Event log for failure event codes in the past 24 hours.  If there was a previous failure, but the test succeeds on the current run, an alert will be sent that the previously seen errors have been cleared.
+The script will query the local Event log for failure event codes in the past 2 hours.  If there was a previous failure, but the test succeeds on the current run, an alert will be sent that the previously seen errors have been cleared.
 
 
 ### Currently Configured Output Options:
