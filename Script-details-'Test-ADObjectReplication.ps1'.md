@@ -2,7 +2,7 @@
     Monitor AD Object Replication
     
 ### DESCRIPTION
-    Each run of the script creates a unique test object in the domain, and tracks it's replication to all other DCs in the domain.
+  Each run of the script creates a unique test object in the domain, and tracks it's replication to all other DCs in the domain.
 
 
  
