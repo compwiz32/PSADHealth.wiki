@@ -9,7 +9,7 @@
 ### Script Type:
   This script must be run as administrator on your tool server to create the Scheduled Tasks to automate the running of the other test scripts in the module.
 
-Note - The sceduled tasks this script creates must be updated to account for the changes to scripts required to make this module.
+Note - The scheduled tasks this script creates have been updated to account for the changes to scripts required to make this module.  Full testing of the change has not been completed.
 
 
 ### Connection type:
