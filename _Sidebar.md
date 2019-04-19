@@ -1,6 +1,6 @@
 ## Overview
 - [Home](https://github.com/compwiz32/PSADHealth/wiki)
-- [Purpose of Toolkit](https://github.com/compwiz32/PSADHealth/wiki/Purpose-of-Toolkit)
+- [History](https://github.com/compwiz32/PSADHealth/wiki/History)
 
 ## Required Service Account
 
