@@ -7,9 +7,6 @@ This toolkit contains a number of monitors for validating the health of Active D
 
 These scripts are built by a group of individuals who recognized that the monitoring tools in their org's were either not able to perform these tests or the tools that could, were too expensive to purchase. They created their own tools and collaborated to make a toolkit of unique, yet useful functions to help them keep better tabs on their AD infrastructure.
 
-### Required Service Account
-A Domain Admin level service account would need to be created for running the associated scheduled tasks so that the scripts would be able to attempt repairs of issues found on the DCs. Alternatively, to run all the monitors, you could avoid making the account a Domain Admin by delegating read/write access to a location in SYSVOL, and to the default computers container. Additional access to attempt repairs could also be delegated. Either way, our guidance would be to lock the usage of this service account to only the Tier0 systems.
-
 ### Tool Selection
 You may not need or want to run all of the included scripts/tests. Every environment is unique and you should feel free to pick and choose what you want to be run.  Each tool is independent of the others, which allows you to run what you want and even augment what we have provided. Even better yet, got a script that checks something we didn't think of? Why don't you contribute that script to the project! 
 
