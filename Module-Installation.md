@@ -6,6 +6,7 @@
     
     ```
     C:\Program Files (x86)\WindowsPowerShell\Modules 
+    C:\Program Files\WindowsPowerShell\Modules
     C:\Users\%username%\Documents\WindowsPowerShell\Modules
     ```
 
