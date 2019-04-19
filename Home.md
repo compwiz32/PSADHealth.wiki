@@ -56,5 +56,32 @@ Feel free to pick and choose what you want run.  Each tool is independent of the
  Please select any of these items and create a Pull Request to help improve this tool set.
 
 ## Style Guide
-  We will be adding guidelines for code style we would like to see in the PRs at some point in the future.
- For now functionality of the code is the priority. 
+- Contact us to reserve an event ID range so there are no conflicts
+- Include the following in your code
+    <#
+    .SYNOPSIS
+    What it is
+    
+    .DESCRIPTION
+    What it Does
+
+    .EXAMPLE
+    Example of how to use this
+
+    .EXAMPLE
+    More examples of how to use this
+   
+    .NOTES
+    Authors: Your Name Here
+    Version: 0.0.0
+    Version Date: MM/DD/YYY
+    
+    
+    EventID Definitions:
+    17XX0 - Failure
+    17XX1 - Beginning of test
+    17XX2 - Testing individual systems
+    17XX3 - End of test
+    17XX4 - Alert Sent
+    17XX5 - Automated Repair Attempted
+    #>
