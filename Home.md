@@ -58,7 +58,8 @@ Feel free to pick and choose what you want run.  Each tool is independent of the
 ## Style Guide
 - Contact us to reserve an event ID range so there are no conflicts
 - Include the following in your code
-    <#
+
+<#
     .SYNOPSIS
     What it is
     
@@ -78,6 +79,7 @@ Feel free to pick and choose what you want run.  Each tool is independent of the
     
     
     EventID Definitions:
+
     17XX0 - Failure
     17XX1 - Beginning of test
     17XX2 - Testing individual systems
