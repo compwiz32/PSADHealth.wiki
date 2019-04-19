@@ -17,6 +17,26 @@
 - [Get-ADLastBackupDate](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Get-ADLastBackupDate)
 - [Get-DCDiskSpace](https://github.com/compwiz32/PSADHealth/wiki/Script-info:-Get-DCDiskSpace)
 
+
+- [Restore-PSADHealthConfig]()
+- [Set-PSADHealthConfig]()
+- [Test-ADConfigMailer]()
+- [Test-ADObjectReplication]()
+- [Test-ADReplication]()
+- [Test-ADServices]()
+- [Test-DCsOnline]()
+- [Test-ExternalDNSServers]()
+- [Test-ExternalTimeSync]()
+- [Test-InternalTimeSync]()
+- [Test-SRVRecords]()
+- [Test-SYSVOL-Replication]()
+
+
+
+
+
+
+
 ## How to Contribute
 - [Code Submission Guidelines](https://github.com/compwiz32/PSADHealth/wiki/Code-Submission-Guidelines)
 
