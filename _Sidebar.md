@@ -3,7 +3,7 @@
 - [History](https://github.com/compwiz32/PSADHealth/wiki/History)
 
 ## Module Installation
-- [Install how-to](https://github.com/compwiz32/PSADHealth/wiki/Module-Installation)
+- [How to Install Module](https://github.com/compwiz32/PSADHealth/wiki/Module-Installation)
 
 ## Design Principles
 - [Design Overview](https://github.com/compwiz32/PSADHealth/wiki/Design-Principles-&-Recommendations#design-overview)
