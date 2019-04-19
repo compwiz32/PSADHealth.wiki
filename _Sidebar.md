@@ -5,10 +5,11 @@
 ## Module Installation
 - [How to Install Module](https://github.com/compwiz32/PSADHealth/wiki/Module-Installation)
 - [Required Service Account](https://github.com/compwiz32/PSADHealth/wiki/Required-Service-Account)
+- [Recommended Tool Server Config](https://github.com/compwiz32/PSADHealth/wiki/Recommended-Tool-Server-Configuration)
 
 ## Design Principles
 - [Design Overview](https://github.com/compwiz32/PSADHealth/wiki/Design-Principles-&-Recommendations#design-overview)
-- [Recommended Tool Server Config](https://github.com/compwiz32/PSADHealth/wiki/Design-Principles-&-Recommendations#recommended-tool-server-configuration)
+
 
 ## Built-in Commands
 - [Copy-Scripts](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Copy-Scripts)
