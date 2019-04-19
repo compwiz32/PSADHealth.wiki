@@ -10,6 +10,7 @@
 - [Copy-Scripts](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Copy-Scripts)
 - [Get-ADConfig](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Get-ADConfig)
 - [Get-ADLastBackupDate](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Get-ADLastBackupDate)
+- [Get-DCDiskSpace](https://github.com/compwiz32/PSADHealth/wiki/Script-info:-Get-DCDiskSpace)
 
 ## How to Contribute
 - [Code Submission Guidelines](https://github.com/compwiz32/PSADHealth/wiki/Code-Submission-Guidelines)
