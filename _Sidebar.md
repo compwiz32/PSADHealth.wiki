@@ -7,7 +7,7 @@
 - [Recommended Tool Server Config](https://github.com/compwiz32/PSADHealth/wiki/Design-Principles-&-Recommendations#recommended-tool-server-configuration)
 
 ## Built-in Commands
-- [Copy-Scripts](https://github.com/compwiz32/PSADHealth/blob/master/Public/Copy-Scripts.ps1)
+- [Copy-Scripts](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Copy-Scripts)
 
 ## How to Contribute
 - [Code Submission Guidelines](https://github.com/compwiz32/PSADHealth/wiki/Code-Submission-Guidelines)
