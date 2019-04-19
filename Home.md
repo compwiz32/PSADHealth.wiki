@@ -1,7 +1,16 @@
-### Welcome to the PSADHealth wiki!
+## Welcome to the PSADHealth wiki!
 
-This toolkit contains a number of monitors for validating the health of Active Directory.
-We have provided some guidance as to the timing, and configuration we believe would be a good baseline for many environments, however, be sure to review these settings and make sure they will work for you.
+### What does this toolkit do?
+This toolkit contains a number of monitors for validating the health of Active Directory. The toolkit consists of functions and scripts that will check specific areas of Active Directory that can be troublesome to keep an eye on with other tools. Each tool in the kit is meant to check a particular aspect of Active Directory and return a result.
+
+**The goal is to have this tool run the various included tasks at regular intervals and alert you only when there is an issue.** These tools are designed to be run as scheduled tasks or scheduled jobs and send email alerts, chatbot updates, slack notifications, etc. You can send the results to the tool that works best for you!
+
+These scripts are built by a group of individuals who recognized that the monitoring tools in their org's were either not able to perform these tests or the tools that could, were too expensive to purchase. They created their own tools and collaborated to make a toolkit of unique, yet useful functions to help them keep better tabs on their AD infrastructure.
+
+
+# 
+
+We have provided some guidance as to the timing and configuration we believe would be a good baseline for many environments, however, be sure to review these settings and make sure they will work for you.
 
 We believe that the configuration should be separate from the test code to provide maximum portability between multiple environments and protect code updates from overwriting your configuration.
 
