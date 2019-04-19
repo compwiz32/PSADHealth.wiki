@@ -28,7 +28,7 @@
 - [Test-ExternalDNSServers]()
 - [Test-ExternalTimeSync]()
 - [Test-InternalTimeSync]()
-- [Test-SRVRecords]()
+- [Test-SRVRecords](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SRVRecords)
 - [Test-SYSVOLReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SYSVOLReplication)
 
 
