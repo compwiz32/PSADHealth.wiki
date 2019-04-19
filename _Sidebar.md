@@ -4,6 +4,7 @@
 
 ## Module Installation
 - [How to Install Module](https://github.com/compwiz32/PSADHealth/wiki/Module-Installation)
+- [Required Service Account] (https://github.com/compwiz32/PSADHealth/wiki/Required-Service-Account)
 
 ## Design Principles
 - [Design Overview](https://github.com/compwiz32/PSADHealth/wiki/Design-Principles-&-Recommendations#design-overview)
