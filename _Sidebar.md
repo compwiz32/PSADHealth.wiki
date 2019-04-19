@@ -29,7 +29,7 @@
 - [Test-ExternalTimeSync]()
 - [Test-InternalTimeSync]()
 - [Test-SRVRecords]()
-- [Test-SYSVOL-Replication]()
+- [Test-SYSVOL-Replication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SYSVOLReplication)
 
 
 
