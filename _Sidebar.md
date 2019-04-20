@@ -18,8 +18,6 @@
 - [Get-ADConfig](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Get-ADConfig)
 - [Get-ADLastBackupDate](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Get-ADLastBackupDate)
 - [Get-DCDiskSpace](https://github.com/compwiz32/PSADHealth/wiki/Script-info:-Get-DCDiskSpace)
-
-### Private Scripts
 - [Restore-PSADHealthConfig]()
 - [Set-PSADHealthConfig](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Set-PSADHealthConfig)
 - [Test-ADConfigMailer]()
@@ -33,8 +31,10 @@
 - [Test-SRVRecords](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SRVRecords)
 - [Test-SYSVOLReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SYSVOLReplication)
 
-### Non-Module Scripts
+### Private Scripts
 
+### Non-Module Scripts
+[PSGraph-ADReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-PSGraph-ADReplication)
 
 
 
