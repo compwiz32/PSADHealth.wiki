@@ -34,7 +34,7 @@
 ### Private Scripts
 
 ### Non-Module Scripts
-[PSGraph-ADReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-PSGraph-ADReplication)
+- [PSGraph-ADReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-PSGraph-ADReplication)
 
 
 
