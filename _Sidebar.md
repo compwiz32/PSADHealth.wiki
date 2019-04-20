@@ -19,7 +19,7 @@
 
 
 - [Restore-PSADHealthConfig]()
-- [Set-PSADHealthConfig]()
+- [Set-PSADHealthConfig](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Set-PSADHealthConfig)
 - [Test-ADConfigMailer]()
 - [Test-ADObjectReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-ADObjectReplication)
 - [Test-ADReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-ADReplication)
@@ -27,7 +27,7 @@
 - [Test-DCsOnline]()
 - [Test-ExternalDNSServers]()
 - [Test-ExternalTimeSync]()
-- [Test-InternalTimeSync]()
+- [Test-InternalTimeSync](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-InternalTimeSync)
 - [Test-SRVRecords](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SRVRecords)
 - [Test-SYSVOLReplication](https://github.com/compwiz32/PSADHealth/wiki/Script-Info:-Test-SYSVOLReplication)
 
